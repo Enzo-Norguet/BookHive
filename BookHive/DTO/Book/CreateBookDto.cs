@@ -1,6 +1,4 @@
-﻿using BookHive.DTO.Author;
-
-namespace BookHive.DTO.Book;
+﻿namespace BookHive.DTO.Book;
 
 public class CreateBookDto
 {

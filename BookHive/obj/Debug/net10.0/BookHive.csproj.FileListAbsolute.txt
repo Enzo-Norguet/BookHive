@@ -184,3 +184,4 @@ C:\Users\fnorg\OneDrive\Documents\BTS\Slam\BookHive\BookHive\obj\Debug\net10.0\r
 C:\Users\fnorg\OneDrive\Documents\BTS\Slam\BookHive\BookHive\obj\Debug\net10.0\BookHive.pdb
 C:\Users\fnorg\OneDrive\Documents\BTS\Slam\BookHive\BookHive\obj\Debug\net10.0\BookHive.genruntimeconfig.cache
 C:\Users\fnorg\OneDrive\Documents\BTS\Slam\BookHive\BookHive\obj\Debug\net10.0\ref\BookHive.dll
+C:\Users\fnorg\OneDrive\Documents\BTS\Slam\BookHive\BookHive\obj\Debug\net10.0\BookHive.sourcelink.json

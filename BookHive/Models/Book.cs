@@ -10,7 +10,7 @@ public class Book
     [MaxLength(2000)] public string? Summary { get; set; }
     [Required] public int PageCount { get; set; }
     [Required] public DateOnly PublishedDate { get; set; }
-    [Required, MaxLength(50)] public int Genre { get; set; }
+    [Required, MaxLength(50)] public string? Genre { get; set; }
     
     [Required] public int AuthorId { get; set; }
     public Author? Author { get; set; }

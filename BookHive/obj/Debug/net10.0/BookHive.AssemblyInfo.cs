@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BookHive")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+14cc7a1090848db6fc959eadcb65d03d35aeac90")]
 [assembly: System.Reflection.AssemblyProductAttribute("BookHive")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BookHive")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
